@@ -5,8 +5,8 @@ import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
-lay = root / 'mxzbook' / 'layout.py'
-cfg = root / 'mxzbook' / 'config.py'
+lay = root / 'wpbook' / 'layout.py'
+cfg = root / 'wpbook' / 'config.py'
 s = lay.read_text(encoding='utf-8')
 
 # ---- 1. 颜色改用 cfg 字段 ----

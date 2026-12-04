@@ -9,9 +9,9 @@ import fitz
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from mxzbook import layout
-from mxzbook.config import Config, _default_chrome
-from mxzbook.parse import parse_post
+from wpbook import layout
+from wpbook.config import Config, _default_chrome
+from wpbook.parse import parse_post
 
 HERE = Path(__file__).resolve().parent.parent
 CHROME = _default_chrome()

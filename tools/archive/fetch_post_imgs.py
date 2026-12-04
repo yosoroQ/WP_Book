@@ -8,7 +8,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from mxzbook.parse import parse_post
+from wpbook.parse import parse_post
 
 HERE = Path(__file__).resolve().parent.parent
 UA = {'User-Agent': 'Mozilla/5.0 Chrome/124', 'Referer': 'http://xx.com/'}

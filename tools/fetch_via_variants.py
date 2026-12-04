@@ -19,7 +19,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from mxzbook.parse import parse_post
+from wpbook.parse import parse_post
 
 HERE = Path(__file__).resolve().parent.parent
 IMG = HERE / 'cache' / 'img'

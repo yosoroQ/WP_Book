@@ -119,11 +119,11 @@ python run.py --cat 29 --refresh
 | `ivory` | 暖象牙 `#FAF6EE` | 梅紫 `#6E3F5C` | 2025 |
 | `indigo` | 白 | 靛蓝 `#2F3E63` | 备用 |
 
-新增主题只需在 `mxzbook/config.py` 的 `THEMES` 里加一项，再把它登记进 `cli.py` 的参数可选项。
+新增主题只需在 `wpbook/config.py` 的 `THEMES` 里加一项，再把它登记进 `cli.py` 的参数可选项。
 
 ## 常用配置
 
-都在 `mxzbook/config.py` 的 `Config` 里，命令行能覆盖的部分见上表。
+都在 `wpbook/config.py` 的 `Config` 里，命令行能覆盖的部分见上表。
 
 | 字段 | 默认 | 作用 |
 |---|---|---|
@@ -143,7 +143,7 @@ python run.py --cat 29 --refresh
 WP_Book/
 ├─ run.py                入口
 ├─ requirements.txt
-├─ mxzbook/
+├─ wpbook/
 │  ├─ config.py          配置、字体回退、九套配色
 │  ├─ dom.py             迷你 DOM（标准库 html.parser）
 │  ├─ netio.py           抓取：重试、编码、URL 转义、403 兜底

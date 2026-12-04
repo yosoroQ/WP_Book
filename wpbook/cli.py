@@ -205,7 +205,7 @@ def main(argv=None):
         except Exception:  # noqa: BLE001
             pass
     p = argparse.ArgumentParser(
-        prog='mxzbook',
+        prog='wpbook',
         description='把 xx.com 某个分类（或指定文章）排成一本可打印的 A4 年度合集 PDF')
     p.add_argument('--cat', default='34', help='分类 ID，对应 ?cat=34（默认 34 = 2018）')
     p.add_argument('--posts', default='', help='只做指定文章，逗号分隔 ?p= 编号，例如 83,84')

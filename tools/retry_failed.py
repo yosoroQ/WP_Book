@@ -29,7 +29,7 @@ targets = [u for u in failed if f'/{year}/' in u or f'/{int(year)+1}/' in u]
 print(f'待补 {len(targets)} 张（{year} 年相关）')
 
 # 建立 url -> pid 映射：用 md5(标准化后的 src) 精确比对
-from mxzbook.parse import parse_post
+from wpbook.parse import parse_post
 pid_of = {}
 targets_md5 = {hashlib.md5(u.encode()).hexdigest(): u for u in targets}
 for f in (HERE / 'cache' / 'posts').glob('*.html'):

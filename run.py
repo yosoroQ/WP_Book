@@ -9,7 +9,7 @@
   python run.py --cat 34 --refresh      # 重新抓取（忽略缓存）
 """
 import sys
-from mxzbook.cli import main
+from wpbook.cli import main
 
 if __name__ == '__main__':
     sys.exit(main())

@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from mxzbook.assets import autocrop_black
+from wpbook.assets import autocrop_black
 
 HERE = Path(__file__).resolve().parent.parent
 n = 0

@@ -8,8 +8,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from mxzbook import layout
-from mxzbook.config import Config, _default_chrome
+from wpbook import layout
+from wpbook.config import Config, _default_chrome
 
 HERE = Path(__file__).resolve().parent.parent
 SAMPLES = HERE / 'build' / 'samples2020'
