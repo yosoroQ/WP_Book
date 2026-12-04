@@ -1,0 +1,35 @@
+# 运行时产物
+build/*
+!build/failed_imgs.json
+output/
+output2/
+
+# 缓存：仓库里只保留示例，完整缓存不提交
+cache/posts/*.html
+!cache/posts/4879.html
+!cache/posts/4258.html
+cache/img/*
+!cache/img/1005_*.jpg
+!cache/img/106_*.jpg
+!cache/img/video_1228.jpg
+!cache/img/qr_0016b305e978.png
+
+# 日志
+run_*.txt
+retry_*.txt
+flow_log.txt
+rebuild_all.txt
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
